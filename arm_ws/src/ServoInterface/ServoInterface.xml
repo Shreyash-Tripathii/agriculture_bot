@@ -1,0 +1,16 @@
+<library path="ServoInterface">
+  <class name="ServoInterface/RobotSystem"
+         type="ServoInterface::RobotSystem"
+         base_class_type="hardware_interface::SystemInterface">
+    <description>
+      Robot hardware plugin for 6 dof robot tutorial.
+    </description>
+  </class>
+  <class name="ServoInterface/RobotController"
+         type="ServoInterface::RobotController"
+         base_class_type="controller_interface::ControllerInterface">
+    <description>
+      Robot controller plugin for 6 dof robot tutorial.
+    </description>
+  </class>
+</library>

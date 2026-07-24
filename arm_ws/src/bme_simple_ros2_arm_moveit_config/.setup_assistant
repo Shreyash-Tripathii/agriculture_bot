@@ -1,0 +1,25 @@
+moveit_setup_assistant_config:
+  urdf:
+    package: bme_ros2_simple_arm
+    relative_path: urdf/mogi_arm.urdf.xacro
+  srdf:
+    relative_path: config/mogi_arm.srdf
+  package_settings:
+    author_name: Shreyash Tripathi
+    author_email: shreyash5600@gmail.com
+    generated_timestamp: 1775117783
+  control_xacro:
+    command:
+      - position
+    state:
+      - position
+      - velocity
+  modified_urdf:
+    xacros:
+      - control_xacro
+  control_xacro:
+    command:
+      - position
+    state:
+      - position
+      - velocity

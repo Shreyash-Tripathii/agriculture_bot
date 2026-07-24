@@ -1,0 +1,29 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://ros.org/wiki/xacro">
+  <xacro:property name="base_length" value="0.220" />
+  <xacro:property name="base_width" value="0.153" />
+  <xacro:property name="base_height" value="0.076" />
+  <xacro:property name="base_mass" value="1" />
+  <!-- set empty on the wheel_mesh_file to use geometry instead of mesh -->
+  <!-- <xacro:property name="base_mesh_file" value="" /> -->
+  <xacro:property name="base_mesh_file" value="file://$(find linorobot2_description)/meshes/chassis.stl" />
+
+  <xacro:property name="wheel_radius" value="0.034" />
+  <xacro:property name="wheel_width" value="0.026" />
+  <xacro:property name="wheel_pos_x" value="0.090" />
+  <xacro:property name="wheel_pos_y" value="0.0875" />
+  <xacro:property name="wheel_pos_z" value="-0.033" />
+  <xacro:property name="wheel_mass" value=".6" />
+  <xacro:property name="wheel_torque" value="20" />
+  <!-- set empty on the wheel_mesh_file to use geometry instead of mesh -->
+  <!-- <xacro:property name="wheel_mesh_file" value="" /> -->
+  <xacro:property name="wheel_mesh_file" value="file://$(find linorobot2_description)/meshes/tire.stl" />
+
+  <xacro:property name="laser_pose">
+    <origin xyz="0.0625 0 0.088" rpy="0 0 3.142857"/>
+  </xacro:property>
+
+  <xacro:property name="depth_sensor_pose">
+    <origin xyz="-0.065 0 0.255" rpy="0 0 0"/>
+  </xacro:property>
+</robot>
